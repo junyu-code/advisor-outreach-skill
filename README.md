@@ -19,6 +19,7 @@
 advisor-outreach-skill/
 ├─ SKILL.md                       # Codex/Agent 可直接加载的 Skill 说明
 ├─ README.md
+├─ docs/optional-adapters.md     # 可选适配器复现指南（Daily 注入 / 邮箱大师同步）
 ├─ references/
 │  ├─ daily-outreach-config.example.json
 │  ├─ reviewed-email-specs.example.json
@@ -99,4 +100,4 @@ advisor-outreach-skill/
 
 ## 与个人版的差异
 
-通用版保留了核心生成、校验、开关与 `.eml` 修复；个人版里依赖特定笔记软件/邮箱客户端的适配脚本（如 Obsidian Daily 链接注入、网易邮箱大师状态同步）已去掉，可按自己的工具链自行扩展。
+通用版保留了核心生成、校验、开关与 `.eml` 修复；个人版里依赖特定笔记软件/邮箱客户端的适配脚本（Obsidian Daily 链接注入、网易邮箱大师状态同步）已去掉，复现步骤与数据流见 [docs/optional-adapters.md](docs/optional-adapters.md)。
