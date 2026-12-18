@@ -1,0 +1,12 @@
+# 目标导师清单示例（复制为 advisor-list.yaml 后填写）
+- name: 王老师
+  school: 示例大学
+  title: 教授
+  email: wang@example.edu
+  homepage: https://example.edu/wang
+  research_interests:
+    - 机器人导航
+    - SLAM
+  fit_note: 与本科导航项目契合
+  priority: 1
+  status: pending

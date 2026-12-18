@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "outreach_enabled": true,
+    "cooldown_days": 14,
+    "default_daily_limit_per_school": 1,
+    "draft_only": true,
+    "require_email_for_draft": true,
+    "attachment_name": "简历.pdf",
+    "attachment_paths": [
+      "assets/resume.pdf"
+    ],
+    "reviewed_email_specs_path": "",
+    "body_length_range": [
+      220,
+      380
+    ],
+    "forbidden_words": [
+      "夏令营",
+      "入营"
+    ]
+  },
+  "student": {
+    "name": "示例同学",
+    "school": "示例大学",
+    "college": "自动化学院",
+    "major": "机器人工程",
+    "grade": "大三",
+    "gpa": "4.0/5.0",
+    "rank": "1/10",
+    "honor": "国家奖学金",
+    "target_admission": "2027级",
+    "status": "已获得推免资格",
+    "email": "student@example.com",
+    "phone": "13800000000",
+    "wechat": "wechat_id",
+    "portfolio_url": "",
+    "research_positioning": "以机器人感知、导航与控制为切入点"
+  },
+  "schools": [
+    {
+      "name": "示例大学",
+      "daily_limit": 1,
+      "advisors": [
+        {
+          "name": "王老师",
+          "title": "教授",
+          "email": "wang@example.edu",
+          "homepage": "https://example.edu/wang",
+          "research_interests": [
+            "机器人导航",
+            "SLAM"
+          ],
+          "priority": 1,
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}

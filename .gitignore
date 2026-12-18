@@ -1,0 +1,15 @@
+# 真实个人配置与产物（仅提交 .example.* 模板）
+references/daily-outreach-config.json
+references/reviewed-email-specs.json
+references/user-profile.md
+references/advisor-list.yaml
+assets/*.pdf
+assets/*.docx
+drafts/
+reports/
+data/*.csv
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
